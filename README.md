@@ -113,7 +113,7 @@ While most of the infrastructure can be deployed using the blueprint two compone
 
 Notice you can test the runbook
 #### Setting up Run As Account
-In order to give the Automation Account the privilege to execute different runbooks automatically, we must first configure a Run As Account. This is done by configuring the Automation Account and going to **account settings -> Run as account**. Here setup a Azure Run As Account.
+In order to give the Automation Account the privilege to execute different runbooks automatically, we must first configure a Run As Account. This is done by configuring the Automation Account and going to **account settings -> Run as account**. Here setup an Azure Run As Account.
 
 The image below illustrates the different buttons in the Azure portal.
 ![Run As Setup](./images/runassetup.png)
@@ -167,3 +167,4 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 Microsoft and any contributors reserve all other rights, whether
 under their respective copyrights, patents, or trademarks, whether by
 implication, estoppel, or otherwise.
+
